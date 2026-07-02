@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESP32 Based Drone | Mubashira Khalid Sayyed</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            ← Back to Portfolio
+        </a>
+    </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="project-hero"
+style="background:url('assets/projects/drone-front.jpeg') center center/contain no-repeat; height:350px;">
+</section>
+<!-- ================= QUICK FACTS ================= -->
+<section>
+<div class="container">
+<h2 class="section-title">
+Quick Facts
+</h2>
+<div class="row g-4">
+<div class="col-md-6 col-lg-3">
+<div class="skill-card">
+<i class="fas fa-helicopter"></i>
+<h4>Project Type</h4>
+<p>Wireless Drone System</p>
+</div>
+</div>
+<div class="col-md-6 col-lg-3">
+<div class="skill-card">
+<i class="fas fa-microchip"></i>
+<h4>Controller</h4>
+<p>ESP32 (ESP-NOW)</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="skill-card">
+<i class="fas fa-wifi"></i>
+<h4>Communication</h4>
+<p>ESP-NOW Protocol</p>
+</div>
+</div>
+<div class="col-md-6 col-lg-3">
+<div class="skill-card">
+<i class="fas fa-gears"></i>
+<h4>Motors</h4>
+<p>4 BLDC Motors + ESCs</p>
+</div>
+</div>
+</div>
+</div>
+
+</section>
+
+<!-- ================= PROJECT OVERVIEW ================= -->
+
+<section>
+
+<div class="container">
+<h2 class="section-title">
+Project Overview
+</h2>
+<p>
+The ESP32 Based Drone is a wireless quadcopter control system designed using two ESP32 development boards that communicate through the ESP-NOW protocol. The transmitter reads joystick inputs and sends control data wirelessly to the receiver ESP32, which generates PWM signals to control four Electronic Speed Controllers (ESCs) connected to four BLDC motors.
+The project focuses on achieving stable wireless communication, efficient motor control, and responsive flight movement without relying on traditional radio transmitter modules. It combines embedded systems, wireless networking, and electronics to build a functional drone control platform.
+</p>
+</div>
+</section>
+
+<!-- ================= PROBLEM STATEMENT ================= -->
+
+<section>
+
+<div class="container">
+<h2 class="section-title">
+Problem Statement
+</h2>
+<p>
+Traditional drone controllers often require dedicated RF modules and commercial flight control systems, which increase the overall cost and complexity. This project explores an alternative solution by utilizing ESP32 microcontrollers and the ESP-NOW protocol to establish reliable, low-latency wireless communication between the transmitter and receiver. The objective is to develop a cost-effective and customizable drone control system while gaining practical experience in embedded systems, wireless communication, and motor control.
+</p>
+</div>
+</section>
+
+<!-- ================= HARDWARE COMPONENTS ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Hardware Components
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+
+<ul>
+
+<li>ESP32 Transmitter</li>
+
+<li> ESP32 Receiver</li>
+
+<li> 4 × BLDC Motors</li>
+
+<li> 4 × Electronic Speed Controllers (ESCs)</li>
+
+<li> Power Distribution Board (PDB)</li>
+
+<li> 2 × Analog Joysticks</li>
+
+</ul>
+
+</div>
+
+<div class="col-md-6">
+
+<ul>
+
+<li> Li-Po Battery</li>
+<li> Drone Frame</li>
+<li> Propellers</li>
+<li> Connecting Wires</li>
+<li> Arduino IDE</li>
+<li> USB Programming Cable</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= TECHNOLOGY STACK ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Technology Stack
+
+</h2>
+
+<div class="tech-stack justify-content-center">
+
+<span>ESP32</span>
+
+<span>ESP-NOW</span>
+
+<span>Arduino IDE</span>
+
+<span>C++</span>
+
+<span>PWM</span>
+
+<span>BLDC Motors</span>
+
+<span>ESC</span>
+
+<span>Wireless Communication</span>
+
+<span>Embedded Systems</span>
+
+<span>Electronics</span>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= WORKING PRINCIPLE ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Working Principle
+
+</h2>
+
+<p>
+
+The transmitter ESP32 continuously reads the positions of two analog joysticks. These joystick values represent throttle, yaw, pitch, and roll movements. The data is transmitted wirelessly using the ESP-NOW protocol to the receiver ESP32.
+
+The receiver processes the incoming data and generates PWM signals for four Electronic Speed Controllers (ESCs). Each ESC controls one BLDC motor, allowing the drone to perform directional movements such as take-off, landing, forward, backward, left, right, and rotation.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= SYSTEM BLOCK DIAGRAM ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+System Block Diagram
+
+</h2>
+
+<p class="text-center mb-3">
+
+The following block diagram illustrates the communication between the transmitter, receiver, and the drone motors.
+
+</p>
+
+<div class="text-center">
+
+<img src="assets/projects/drone-block-diagram.jpeg"
+
+class="img-fluid rounded shadow block-diagram"
+
+alt="Drone Block Diagram">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= TRANSMITTER FLOWCHART ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Transmitter Flowchart
+
+</h2>
+
+<p class="text-center mb-3">
+
+The transmitter continuously reads joystick inputs and sends control commands using ESP-NOW.
+
+</p>
+
+<div class="text-center">
+
+<img src="assets/projects/drone-flowchart.jpeg"
+
+class="img-fluid rounded shadow block-diagram"
+
+alt="Transmitter Flowchart">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= RECEIVER FLOWCHART ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Receiver Flowchart
+
+</h2>
+
+<p class="text-center mb-3">
+
+The receiver accepts the transmitted data, processes the values, and generates PWM signals to control the four ESCs and BLDC motors.
+
+</p>
+
+<div class="text-center">
+
+<img src="assets/projects/drone-flowchart2.jpeg"
+
+class="img-fluid rounded shadow block-diagram"
+
+alt="Receiver Flowchart">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= KEY FEATURES ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Key Features
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+
+<ul>
+
+<li>🚁 Wireless drone control using ESP-NOW.</li>
+
+<li>🎮 Dual joystick transmitter for intuitive flight control.</li>
+
+<li>⚡ Real-time communication between transmitter and receiver ESP32.</li>
+
+<li>🔄 Independent PWM control for four ESCs and BLDC motors.</li>
+
+<li>⬆️ Supports throttle, pitch, roll, and yaw movements.</li>
+
+</ul>
+
+</div>
+
+<div class="col-md-6">
+
+<ul>
+
+<li>📡 Low-latency wireless communication.</li>
+
+<li>🔋 Compact embedded system using ESP32 microcontrollers.</li>
+
+<li>🛠️ Modular hardware design for future expansion.</li>
+
+<li>⚙️ Suitable for custom drone development and experimentation.</li>
+
+<li>💻 Built using open-source tools and embedded programming.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= MY CONTRIBUTION ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+My Contribution
+
+</h2>
+
+<p>
+
+I designed and developed the wireless communication system using two ESP32 boards and the ESP-NOW protocol. I programmed both the transmitter and receiver modules, interfaced dual joysticks with the transmitter ESP32, generated PWM signals for the ESCs, tested motor control, and integrated the hardware components including the Power Distribution Board (PDB), BLDC motors, and ESCs. I also performed debugging, calibration, and testing to improve communication reliability and motor response.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= CHALLENGES FACED ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Challenges Faced
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+
+<div class="skill-card">
+
+<i class="fas fa-wifi"></i>
+
+<h4>Wireless Communication</h4>
+
+<p>
+
+Establishing stable ESP-NOW communication while minimizing packet loss and ensuring reliable real-time data transfer.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<div class="skill-card">
+
+<i class="fas fa-fan"></i>
+
+<h4>Motor Synchronization</h4>
+
+<p>
+
+Synchronizing four BLDC motors and ESCs to achieve balanced and smooth operation.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<div class="skill-card">
+
+<i class="fas fa-bug"></i>
+
+<h4>Debugging</h4>
+
+<p>
+
+Troubleshooting hardware connections, PWM signal generation, and joystick calibration during development.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<div class="skill-card">
+
+<i class="fas fa-microchip"></i>
+
+<h4>Embedded Integration</h4>
+
+<p>
+
+Integrating multiple hardware components into a reliable embedded control system.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= WHAT I LEARNED ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+What I Learned
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+
+<ul>
+
+<li>✔ ESP32 programming using Arduino IDE.</li>
+
+<li>✔ ESP-NOW wireless communication protocol.</li>
+
+<li>✔ PWM signal generation for ESCs.</li>
+
+<li>✔ BLDC motor control techniques.</li>
+
+<li>✔ Hardware interfacing and embedded debugging.</li>
+
+</ul>
+
+</div>
+
+<div class="col-md-6">
+
+<ul>
+
+<li>✔ Power distribution and wiring practices.</li>
+
+<li>✔ Real-time embedded system design.</li>
+
+<li>✔ Testing and troubleshooting electronic systems.</li>
+
+<li>✔ Integration of hardware and software.</li>
+
+<li>✔ Practical engineering project development.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FUTURE ENHANCEMENTS ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Future Enhancements
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="skill-card">
+
+<i class="fas fa-location-crosshairs"></i>
+
+<h4>GPS Navigation</h4>
+
+<p>
+
+Integrate GPS for autonomous navigation and waypoint-based flight.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="skill-card">
+
+<i class="fas fa-camera"></i>
+
+<h4>FPV Camera</h4>
+
+<p>
+
+Add a live video transmission system for first-person view (FPV) operation.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="skill-card">
+
+<i class="fas fa-brain"></i>
+
+<h4>Autonomous Flight</h4>
+
+<p>
+
+Implement AI-assisted obstacle detection, stabilization, and autonomous flight capabilities.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PROJECT GALLERY ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Prototype Gallery
+
+</h2>
+
+<p class="text-center mb-5">
+
+The following image shows the prototype of the ESP32-based drone developed during the project.
+
+</p>
+
+<div class="row justify-content-center">
+
+<div class="col-lg-8">
+
+<div class="project-card">
+
+<img src="assets/projects/drone-banner.jpeg"
+
+alt="ESP32 Drone Prototype">
+
+<div class="project-content">
+
+<h3>ESP32 Based Drone Prototype</h3>
+
+<p>
+
+This prototype integrates two ESP32 development boards, four BLDC motors, four Electronic Speed Controllers (ESCs), a Power Distribution Board (PDB), dual joystick control, and ESP-NOW wireless communication. It was assembled and tested to validate reliable motor control and real-time wireless data transmission.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PROJECT OUTCOME ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Project Outcome
+
+</h2>
+
+<p>
+
+The ESP32 Based Drone project successfully demonstrated the implementation of a wireless quadcopter control system using the ESP-NOW communication protocol. The project provided practical experience in embedded systems, wireless networking, PWM motor control, and hardware integration. Through designing, assembling, programming, and testing the system, I strengthened my understanding of real-time communication, electronics, and embedded software development. This project reflects my interest in core Electronics and Telecommunication engineering and my ability to apply theoretical concepts to solve real-world engineering problems.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= BACK BUTTON ================= -->
+
+<section class="text-center mb-5">
+
+<a href="index.html" class="btn btn-primary btn-lg">
+
+<i class="fas fa-arrow-left"></i>
+
+Back to Portfolio
+
+</a>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<div class="container text-center">
+
+<p>
+
+© 2026 Mubashira Khalid Sayyed • Portfolio Project
+
+</p>
+
+</div>
+
+</footer>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

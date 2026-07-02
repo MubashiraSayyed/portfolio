@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Audio to Indian Sign Language Translator | Mubashira Khalid Sayyed</title>
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg fixed-top">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+
+            ← Back to Portfolio
+
+        </a>
+
+    </div>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section class="project-hero"
+style="background:url('assets/projects/translator-banner.jpeg') center center/cover no-repeat; height:450px;" >
+
+</section>
+
+<!-- ================= QUICK FACTS ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Quick Facts
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-6 col-lg-3">
+
+<div class="skill-card">
+
+<i class="fas fa-code"></i>
+
+<h4>Project Type</h4>
+
+<p>Python Desktop Application</p>
+
+</div>
+
+</div>
+
+<div class="col-md-6 col-lg-3">
+
+<div class="skill-card">
+
+<i class="fas fa-universal-access"></i>
+
+<h4>Domain</h4>
+
+<p>Accessibility</p>
+
+</div>
+
+</div>
+
+<div class="col-md-6 col-lg-3">
+
+<div class="skill-card">
+
+<i class="fab fa-python"></i>
+
+<h4>Language</h4>
+
+<p>Python</p>
+
+</div>
+
+</div>
+
+<div class="col-md-6 col-lg-3">
+
+<div class="skill-card">
+
+<i class="fas fa-desktop"></i>
+
+<h4>Platform</h4>
+
+<p>Desktop Application</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PROJECT OVERVIEW ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Project Overview
+
+</h2>
+
+<p>
+
+The Audio to Indian Sign Language Translator is a Python-based desktop application designed to improve communication for people with hearing impairments. The application captures spoken English through a microphone, converts it into text using speech recognition, and displays the corresponding Indian Sign Language (ISL) animations.
+
+When a complete sign animation is unavailable, the application intelligently displays the word character by character using alphabet-wise ISL animations, ensuring that the complete message can still be communicated effectively.
+
+The project integrates multiple Python libraries including SpeechRecognition, PyAudio, Tkinter, Pillow, and OpenCV to provide a simple, interactive, and user-friendly experience.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= PROBLEM STATEMENT ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Problem Statement
+
+</h2>
+
+<p>
+
+Communication between hearing and hearing-impaired individuals can be challenging, especially when a sign language interpreter is unavailable. This project aims to reduce that communication gap by converting spoken English into Indian Sign Language animations, allowing users to communicate more effectively through an accessible and easy-to-use desktop application.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= WORKING ARCHITECTURE ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Working Architecture
+
+</h2>
+
+<p class="text-center mb-4">
+
+The application follows a simple workflow. Voice input is captured through a microphone, converted into text using a speech recognition engine, matched with the available Indian Sign Language dataset, and finally displayed as animated sign language GIFs. If an exact word animation is unavailable, alphabet-wise signs are displayed instead.
+
+</p>
+
+<div class="text-center">
+
+<img src="assets/projects/translator-block-diagram.png"
+class="img-fluid rounded shadow block-diagram"
+alt="Working Architecture">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= TECHNOLOGY STACK ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Technology Stack
+
+</h2>
+
+<div class="tech-stack justify-content-center">
+
+<span>Python</span>
+
+<span>SpeechRecognition</span>
+
+<span>PyAudio</span>
+
+<span>PocketSphinx</span>
+
+<span>Google Speech Recognition</span>
+
+<span>OpenCV</span>
+
+<span>NumPy</span>
+
+<span>Matplotlib</span>
+
+<span>Pillow (PIL)</span>
+
+<span>Tkinter</span>
+
+<span>EasyGUI</span>
+
+<span>VS Code</span>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= KEY FEATURES ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Key Features
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+
+<ul>
+
+<li>🎤 Real-time voice input through microphone.</li>
+
+<li>🔊 Speech-to-text conversion.</li>
+
+<li>🤟 Indian Sign Language (ISL) translation.</li>
+
+<li>🔤 Alphabet-wise sign display when a complete word is unavailable.</li>
+
+<li>🖥️ User-friendly desktop GUI.</li>
+
+</ul>
+
+</div>
+
+<div class="col-md-6">
+
+<ul>
+
+<li>⚡ Fast speech processing.</li>
+
+<li>📚 Predefined ISL vocabulary.</li>
+
+<li>🧩 Modular Python implementation.</li>
+
+<li>💻 Offline support using PocketSphinx (when configured).</li>
+
+<li>📁 Easy to extend with additional vocabulary.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= MY CONTRIBUTION ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+My Contribution
+
+</h2>
+
+<p>
+
+I developed and integrated the major components of the application, including speech recognition, text processing, graphical user interface, and Indian Sign Language animation display. I worked on integrating multiple Python libraries to build a seamless workflow from voice input to visual sign output. I also managed the ISL animation dataset and implemented the alphabet-wise fallback mechanism for words that were not available in the predefined vocabulary.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= CHALLENGES FACED ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Challenges Faced
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+
+<div class="skill-card">
+
+<i class="fas fa-microphone"></i>
+
+<h4>Speech Recognition</h4>
+
+<p>
+
+Improving voice recognition accuracy under different speaking conditions and minimizing recognition errors.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<div class="skill-card">
+
+<i class="fas fa-images"></i>
+
+<h4>Animation Management</h4>
+
+<p>
+
+Managing a large collection of Indian Sign Language GIF animations and displaying the correct animation efficiently.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<div class="skill-card">
+
+<i class="fas fa-code-branch"></i>
+
+<h4>Library Integration</h4>
+
+<p>
+
+Integrating SpeechRecognition, Tkinter, Pillow, OpenCV, and other Python libraries into one application.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<div class="skill-card">
+
+<i class="fas fa-language"></i>
+
+<h4>Unknown Words</h4>
+
+<p>
+
+Handling words that were not available in the ISL dataset by implementing an alphabet-wise translation approach.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= WHAT I LEARNED ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+What I Learned
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+
+<ul>
+
+<li>✔ Speech recognition using Python.</li>
+
+<li>✔ GUI development with Tkinter.</li>
+
+<li>✔ Working with Python libraries.</li>
+
+<li>✔ Image and GIF processing using Pillow.</li>
+
+<li>✔ Audio input handling using PyAudio.</li>
+
+</ul>
+
+</div>
+
+<div class="col-md-6">
+
+<ul>
+
+<li>✔ Accessibility-focused application development.</li>
+
+<li>✔ Managing multimedia resources.</li>
+
+<li>✔ Error handling in speech recognition.</li>
+
+<li>✔ Python project structuring.</li>
+
+<li>✔ Problem-solving using modular programming.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FUTURE ENHANCEMENTS ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Future Enhancements
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="skill-card">
+
+<i class="fas fa-language"></i>
+
+<h4>Multi-language Support</h4>
+
+<p>
+
+Support speech recognition for multiple Indian languages.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="skill-card">
+
+<i class="fas fa-brain"></i>
+
+<h4>AI-Based Translation</h4>
+
+<p>
+
+Generate sign language dynamically using AI instead of relying only on pre-recorded GIFs.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="skill-card">
+
+<i class="fas fa-mobile-alt"></i>
+
+<h4>Mobile Application</h4>
+
+<p>
+
+Develop an Android application for easier accessibility and wider adoption.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= OUTPUT GALLERY ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Project Output
+
+</h2>
+
+<p class="text-center mb-5">
+
+The following screenshots demonstrate how the application converts spoken English into Indian Sign Language animations.
+
+</p>
+
+<div class="row g-4">
+
+<!-- Output 1 -->
+
+<div class="col-lg-6">
+
+<div class="project-card">
+
+<img src="assets/projects/translator-1.png"
+alt="Hello Translation">
+
+<div class="project-content">
+
+<h3>Voice Input : "Hello"</h3>
+
+<p>
+
+The application successfully recognizes the spoken word <strong>"Hello"</strong> and displays the corresponding Indian Sign Language animation, demonstrating accurate speech recognition and sign mapping.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Output 2 -->
+
+<div class="col-lg-6">
+
+<div class="project-card">
+
+<img src="assets/projects/translator-2.png"
+alt="Good Afternoon Translation">
+
+<div class="project-content">
+
+<h3>Voice Input : "Good Afternoon"</h3>
+
+<p>
+
+The application converts the spoken phrase <strong>"Good Afternoon"</strong> into Indian Sign Language by displaying the appropriate animation from the available ISL dataset.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PROJECT OUTCOME ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Project Outcome
+
+</h2>
+
+<p>
+
+The Audio to Indian Sign Language Translator demonstrates how speech recognition and multimedia technologies can be combined to improve accessibility for people with hearing impairments. By integrating voice recognition with Indian Sign Language animations, the project provides an intuitive way to bridge communication gaps. It also strengthened my practical knowledge of Python application development, speech processing, GUI design, image handling, and the integration of multiple libraries into a single application.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= BACK BUTTON ================= -->
+
+<section class="text-center mb-5">
+
+<a href="index.html" class="btn btn-primary btn-lg">
+
+<i class="fas fa-arrow-left"></i>
+
+Back to Portfolio
+
+</a>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<div class="container text-center">
+
+<p>
+
+© 2026 Mubashira Khalid Sayyed • Portfolio Project
+
+</p>
+
+</div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
